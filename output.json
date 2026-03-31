@@ -1,0 +1,772 @@
+{
+  "conflict_graph": {
+    "A::Physics Lab::0": [
+      "A::Math::0",
+      "A::Math::1",
+      "A::Math::2",
+      "A::Physics::0",
+      "A::Physics::1"
+    ],
+    "A::Math::0": [
+      "A::Physics Lab::0",
+      "A::Math::1",
+      "A::Math::2",
+      "A::Physics::0",
+      "A::Physics::1",
+      "B::Math::0",
+      "B::Math::1"
+    ],
+    "A::Physics::0": [
+      "A::Physics Lab::0",
+      "A::Math::0",
+      "A::Math::1",
+      "A::Math::2",
+      "A::Physics::1",
+      "B::Math::0",
+      "B::Math::1"
+    ],
+    "A::Math::1": [
+      "A::Physics Lab::0",
+      "A::Math::0",
+      "A::Math::2",
+      "A::Physics::0",
+      "A::Physics::1",
+      "B::Math::0",
+      "B::Math::1"
+    ],
+    "B::Chemistry::0": [
+      "B::Chemistry Lab::0",
+      "B::Chemistry::1",
+      "B::Chemistry::2",
+      "B::Math::0",
+      "B::Math::1"
+    ],
+    "B::Chemistry::1": [
+      "B::Chemistry Lab::0",
+      "B::Chemistry::0",
+      "B::Chemistry::2",
+      "B::Math::0",
+      "B::Math::1"
+    ],
+    "B::Chemistry Lab::0": [
+      "B::Chemistry::0",
+      "B::Chemistry::1",
+      "B::Chemistry::2",
+      "B::Math::0",
+      "B::Math::1"
+    ],
+    "B::Math::0": [
+      "B::Chemistry Lab::0",
+      "A::Math::0",
+      "A::Math::1",
+      "A::Math::2",
+      "A::Physics::0",
+      "A::Physics::1",
+      "B::Chemistry::0",
+      "B::Chemistry::1",
+      "B::Chemistry::2",
+      "B::Math::1"
+    ],
+    "B::Math::1": [
+      "B::Chemistry Lab::0",
+      "A::Math::0",
+      "A::Math::1",
+      "A::Math::2",
+      "A::Physics::0",
+      "A::Physics::1",
+      "B::Chemistry::0",
+      "B::Chemistry::1",
+      "B::Chemistry::2",
+      "B::Math::0"
+    ],
+    "A::Math::2": [
+      "A::Physics Lab::0",
+      "A::Math::0",
+      "A::Math::1",
+      "A::Physics::0",
+      "A::Physics::1",
+      "B::Math::0",
+      "B::Math::1"
+    ],
+    "B::Chemistry::2": [
+      "B::Chemistry Lab::0",
+      "B::Chemistry::0",
+      "B::Chemistry::1",
+      "B::Math::0",
+      "B::Math::1"
+    ],
+    "A::Physics::1": [
+      "A::Physics Lab::0",
+      "A::Math::0",
+      "A::Math::1",
+      "A::Math::2",
+      "A::Physics::0",
+      "B::Math::0",
+      "B::Math::1"
+    ]
+  },
+  "runtime_ms": 1,
+  "working_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ],
+  "time_slots": [
+    "09:00-09:55",
+    "10:00-10:55",
+    "11:00-11:55",
+    "12:00-12:55"
+  ],
+  "sections": [
+    {
+      "name": "A",
+      "subjects": [
+        {
+          "duration": 1,
+          "teacher": "Alice",
+          "type": "Lecture",
+          "weekly_frequency": 3,
+          "priority": 1,
+          "name": "Math"
+        },
+        {
+          "duration": 1,
+          "teacher": "Bob",
+          "type": "Lecture",
+          "weekly_frequency": 2,
+          "priority": 1,
+          "name": "Physics"
+        },
+        {
+          "duration": 2,
+          "teacher": "Bob",
+          "type": "Lab",
+          "weekly_frequency": 1,
+          "priority": 10,
+          "name": "Physics Lab"
+        }
+      ]
+    },
+    {
+      "name": "B",
+      "subjects": [
+        {
+          "duration": 1,
+          "teacher": "Cara",
+          "type": "Lecture",
+          "weekly_frequency": 3,
+          "priority": 1,
+          "name": "Chemistry"
+        },
+        {
+          "duration": 1,
+          "teacher": "Alice",
+          "type": "Lecture",
+          "weekly_frequency": 2,
+          "priority": 1,
+          "name": "Math"
+        },
+        {
+          "duration": 2,
+          "teacher": "Cara",
+          "type": "Lab",
+          "weekly_frequency": 1,
+          "priority": 10,
+          "name": "Chemistry Lab"
+        }
+      ]
+    }
+  ],
+  "teachers": [
+    {
+      "name": "Alice",
+      "availability": [
+        {
+          "slot": 0,
+          "day": 0
+        },
+        {
+          "slot": 1,
+          "day": 0
+        },
+        {
+          "slot": 2,
+          "day": 0
+        },
+        {
+          "slot": 3,
+          "day": 0
+        },
+        {
+          "slot": 0,
+          "day": 1
+        },
+        {
+          "slot": 1,
+          "day": 1
+        },
+        {
+          "slot": 2,
+          "day": 1
+        },
+        {
+          "slot": 3,
+          "day": 1
+        },
+        {
+          "slot": 0,
+          "day": 2
+        },
+        {
+          "slot": 1,
+          "day": 2
+        },
+        {
+          "slot": 2,
+          "day": 2
+        },
+        {
+          "slot": 3,
+          "day": 2
+        }
+      ]
+    },
+    {
+      "name": "Bob",
+      "availability": [
+        {
+          "slot": 0,
+          "day": 0
+        },
+        {
+          "slot": 1,
+          "day": 1
+        },
+        {
+          "slot": 1,
+          "day": 0
+        },
+        {
+          "slot": 0,
+          "day": 3
+        },
+        {
+          "slot": 2,
+          "day": 0
+        },
+        {
+          "slot": 1,
+          "day": 3
+        },
+        {
+          "slot": 0,
+          "day": 1
+        },
+        {
+          "slot": 2,
+          "day": 1
+        },
+        {
+          "slot": 0,
+          "day": 2
+        },
+        {
+          "slot": 1,
+          "day": 2
+        },
+        {
+          "slot": 2,
+          "day": 2
+        },
+        {
+          "slot": 2,
+          "day": 3
+        }
+      ]
+    },
+    {
+      "name": "Cara",
+      "availability": [
+        {
+          "slot": 1,
+          "day": 0
+        },
+        {
+          "slot": 2,
+          "day": 1
+        },
+        {
+          "slot": 2,
+          "day": 0
+        },
+        {
+          "slot": 1,
+          "day": 3
+        },
+        {
+          "slot": 3,
+          "day": 0
+        },
+        {
+          "slot": 2,
+          "day": 3
+        },
+        {
+          "slot": 1,
+          "day": 1
+        },
+        {
+          "slot": 3,
+          "day": 1
+        },
+        {
+          "slot": 1,
+          "day": 2
+        },
+        {
+          "slot": 2,
+          "day": 2
+        },
+        {
+          "slot": 3,
+          "day": 2
+        },
+        {
+          "slot": 3,
+          "day": 3
+        }
+      ]
+    }
+  ],
+  "classrooms": [
+    {
+      "id": "R101",
+      "type": "normal"
+    },
+    {
+      "id": "R102",
+      "type": "normal"
+    },
+    {
+      "id": "Lab1",
+      "type": "lab"
+    },
+    {
+      "id": "Lab2",
+      "type": "lab"
+    }
+  ],
+  "current_timetable": [
+    {
+      "day": 0,
+      "classroom": "Lab1",
+      "start_slot": 0,
+      "teacher": "Bob",
+      "type": "Lab",
+      "duration": 2,
+      "subject": "Physics Lab",
+      "section": "A",
+      "request_id": "A::Physics Lab::0"
+    },
+    {
+      "day": 0,
+      "classroom": "Lab2",
+      "start_slot": 1,
+      "teacher": "Cara",
+      "type": "Lab",
+      "duration": 2,
+      "subject": "Chemistry Lab",
+      "section": "B",
+      "request_id": "B::Chemistry Lab::0"
+    },
+    {
+      "day": 0,
+      "classroom": "R101",
+      "start_slot": 2,
+      "teacher": "Alice",
+      "type": "Lecture",
+      "duration": 1,
+      "subject": "Math",
+      "section": "A",
+      "request_id": "A::Math::0"
+    },
+    {
+      "day": 0,
+      "classroom": "R101",
+      "start_slot": 3,
+      "teacher": "Alice",
+      "type": "Lecture",
+      "duration": 1,
+      "subject": "Math",
+      "section": "A",
+      "request_id": "A::Math::1"
+    },
+    {
+      "day": 1,
+      "classroom": "R101",
+      "start_slot": 0,
+      "teacher": "Alice",
+      "type": "Lecture",
+      "duration": 1,
+      "subject": "Math",
+      "section": "A",
+      "request_id": "A::Math::2"
+    },
+    {
+      "day": 1,
+      "classroom": "R101",
+      "start_slot": 1,
+      "teacher": "Bob",
+      "type": "Lecture",
+      "duration": 1,
+      "subject": "Physics",
+      "section": "A",
+      "request_id": "A::Physics::0"
+    },
+    {
+      "day": 1,
+      "classroom": "R101",
+      "start_slot": 2,
+      "teacher": "Bob",
+      "type": "Lecture",
+      "duration": 1,
+      "subject": "Physics",
+      "section": "A",
+      "request_id": "A::Physics::1"
+    },
+    {
+      "day": 0,
+      "classroom": "R102",
+      "start_slot": 3,
+      "teacher": "Cara",
+      "type": "Lecture",
+      "duration": 1,
+      "subject": "Chemistry",
+      "section": "B",
+      "request_id": "B::Chemistry::0"
+    },
+    {
+      "day": 1,
+      "classroom": "R102",
+      "start_slot": 1,
+      "teacher": "Cara",
+      "type": "Lecture",
+      "duration": 1,
+      "subject": "Chemistry",
+      "section": "B",
+      "request_id": "B::Chemistry::1"
+    },
+    {
+      "day": 1,
+      "classroom": "R102",
+      "start_slot": 2,
+      "teacher": "Cara",
+      "type": "Lecture",
+      "duration": 1,
+      "subject": "Chemistry",
+      "section": "B",
+      "request_id": "B::Chemistry::2"
+    },
+    {
+      "day": 0,
+      "classroom": "R101",
+      "start_slot": 0,
+      "teacher": "Alice",
+      "type": "Lecture",
+      "duration": 1,
+      "subject": "Math",
+      "section": "B",
+      "request_id": "B::Math::0"
+    },
+    {
+      "day": 1,
+      "classroom": "R101",
+      "start_slot": 3,
+      "teacher": "Alice",
+      "type": "Lecture",
+      "duration": 1,
+      "subject": "Math",
+      "section": "B",
+      "request_id": "B::Math::1"
+    }
+  ],
+  "alternatives": [
+    [
+      {
+        "day": 0,
+        "classroom": "Lab1",
+        "start_slot": 0,
+        "teacher": "Bob",
+        "type": "Lab",
+        "duration": 2,
+        "subject": "Physics Lab",
+        "section": "A",
+        "request_id": "A::Physics Lab::0"
+      },
+      {
+        "day": 0,
+        "classroom": "Lab2",
+        "start_slot": 1,
+        "teacher": "Cara",
+        "type": "Lab",
+        "duration": 2,
+        "subject": "Chemistry Lab",
+        "section": "B",
+        "request_id": "B::Chemistry Lab::0"
+      },
+      {
+        "day": 0,
+        "classroom": "R101",
+        "start_slot": 2,
+        "teacher": "Alice",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Math",
+        "section": "A",
+        "request_id": "A::Math::0"
+      },
+      {
+        "day": 0,
+        "classroom": "R101",
+        "start_slot": 3,
+        "teacher": "Alice",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Math",
+        "section": "A",
+        "request_id": "A::Math::1"
+      },
+      {
+        "day": 1,
+        "classroom": "R101",
+        "start_slot": 0,
+        "teacher": "Alice",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Math",
+        "section": "A",
+        "request_id": "A::Math::2"
+      },
+      {
+        "day": 1,
+        "classroom": "R101",
+        "start_slot": 1,
+        "teacher": "Bob",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Physics",
+        "section": "A",
+        "request_id": "A::Physics::0"
+      },
+      {
+        "day": 1,
+        "classroom": "R101",
+        "start_slot": 2,
+        "teacher": "Bob",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Physics",
+        "section": "A",
+        "request_id": "A::Physics::1"
+      },
+      {
+        "day": 0,
+        "classroom": "R102",
+        "start_slot": 3,
+        "teacher": "Cara",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Chemistry",
+        "section": "B",
+        "request_id": "B::Chemistry::0"
+      },
+      {
+        "day": 1,
+        "classroom": "R102",
+        "start_slot": 1,
+        "teacher": "Cara",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Chemistry",
+        "section": "B",
+        "request_id": "B::Chemistry::1"
+      },
+      {
+        "day": 1,
+        "classroom": "R102",
+        "start_slot": 2,
+        "teacher": "Cara",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Chemistry",
+        "section": "B",
+        "request_id": "B::Chemistry::2"
+      },
+      {
+        "day": 0,
+        "classroom": "R101",
+        "start_slot": 0,
+        "teacher": "Alice",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Math",
+        "section": "B",
+        "request_id": "B::Math::0"
+      },
+      {
+        "day": 1,
+        "classroom": "R101",
+        "start_slot": 3,
+        "teacher": "Alice",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Math",
+        "section": "B",
+        "request_id": "B::Math::1"
+      }
+    ],
+    [
+      {
+        "day": 0,
+        "classroom": "Lab1",
+        "start_slot": 0,
+        "teacher": "Bob",
+        "type": "Lab",
+        "duration": 2,
+        "subject": "Physics Lab",
+        "section": "A",
+        "request_id": "A::Physics Lab::0"
+      },
+      {
+        "day": 0,
+        "classroom": "Lab2",
+        "start_slot": 1,
+        "teacher": "Cara",
+        "type": "Lab",
+        "duration": 2,
+        "subject": "Chemistry Lab",
+        "section": "B",
+        "request_id": "B::Chemistry Lab::0"
+      },
+      {
+        "day": 0,
+        "classroom": "R101",
+        "start_slot": 2,
+        "teacher": "Alice",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Math",
+        "section": "A",
+        "request_id": "A::Math::0"
+      },
+      {
+        "day": 0,
+        "classroom": "R101",
+        "start_slot": 3,
+        "teacher": "Alice",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Math",
+        "section": "A",
+        "request_id": "A::Math::1"
+      },
+      {
+        "day": 1,
+        "classroom": "R101",
+        "start_slot": 0,
+        "teacher": "Alice",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Math",
+        "section": "A",
+        "request_id": "A::Math::2"
+      },
+      {
+        "day": 1,
+        "classroom": "R101",
+        "start_slot": 1,
+        "teacher": "Bob",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Physics",
+        "section": "A",
+        "request_id": "A::Physics::0"
+      },
+      {
+        "day": 1,
+        "classroom": "R101",
+        "start_slot": 2,
+        "teacher": "Bob",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Physics",
+        "section": "A",
+        "request_id": "A::Physics::1"
+      },
+      {
+        "day": 0,
+        "classroom": "R102",
+        "start_slot": 3,
+        "teacher": "Cara",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Chemistry",
+        "section": "B",
+        "request_id": "B::Chemistry::0"
+      },
+      {
+        "day": 1,
+        "classroom": "R102",
+        "start_slot": 1,
+        "teacher": "Cara",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Chemistry",
+        "section": "B",
+        "request_id": "B::Chemistry::1"
+      },
+      {
+        "day": 1,
+        "classroom": "R102",
+        "start_slot": 2,
+        "teacher": "Cara",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Chemistry",
+        "section": "B",
+        "request_id": "B::Chemistry::2"
+      },
+      {
+        "day": 0,
+        "classroom": "R101",
+        "start_slot": 0,
+        "teacher": "Alice",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Math",
+        "section": "B",
+        "request_id": "B::Math::0"
+      },
+      {
+        "day": 1,
+        "classroom": "R102",
+        "start_slot": 3,
+        "teacher": "Alice",
+        "type": "Lecture",
+        "duration": 1,
+        "subject": "Math",
+        "section": "B",
+        "request_id": "B::Math::1"
+      }
+    ]
+  ],
+  "complexity": {
+    "space": "O(N + D*S*(sections+teachers+rooms)) for recursion stack and occupancy structures.",
+    "time": "Worst-case O(P^N) backtracking with heuristic ordering; practical pruning depends on constraints."
+  },
+  "explored_states": 12,
+  "message": "Generated valid timetable alternatives using CSP backtracking.",
+  "success": true
+}

@@ -1,0 +1,258 @@
+{
+  "action": "generate",
+  "working_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ],
+  "time_slots": [
+    "09:00-09:55",
+    "10:00-10:55",
+    "11:00-11:55",
+    "12:00-12:55"
+  ],
+  "classrooms": [
+    {
+      "id": "R101",
+      "type": "normal"
+    },
+    {
+      "id": "R102",
+      "type": "normal"
+    },
+    {
+      "id": "Lab1",
+      "type": "lab"
+    },
+    {
+      "id": "Lab2",
+      "type": "lab"
+    }
+  ],
+  "teachers": [
+    {
+      "name": "Alice",
+      "availability": [
+        {
+          "day": 0,
+          "slot": 0
+        },
+        {
+          "day": 0,
+          "slot": 1
+        },
+        {
+          "day": 0,
+          "slot": 2
+        },
+        {
+          "day": 0,
+          "slot": 3
+        },
+        {
+          "day": 1,
+          "slot": 0
+        },
+        {
+          "day": 1,
+          "slot": 1
+        },
+        {
+          "day": 1,
+          "slot": 2
+        },
+        {
+          "day": 1,
+          "slot": 3
+        },
+        {
+          "day": 2,
+          "slot": 0
+        },
+        {
+          "day": 2,
+          "slot": 1
+        },
+        {
+          "day": 2,
+          "slot": 2
+        },
+        {
+          "day": 2,
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Bob",
+      "availability": [
+        {
+          "day": 0,
+          "slot": 0
+        },
+        {
+          "day": 0,
+          "slot": 1
+        },
+        {
+          "day": 0,
+          "slot": 2
+        },
+        {
+          "day": 1,
+          "slot": 0
+        },
+        {
+          "day": 1,
+          "slot": 1
+        },
+        {
+          "day": 1,
+          "slot": 2
+        },
+        {
+          "day": 2,
+          "slot": 0
+        },
+        {
+          "day": 2,
+          "slot": 1
+        },
+        {
+          "day": 2,
+          "slot": 2
+        },
+        {
+          "day": 3,
+          "slot": 0
+        },
+        {
+          "day": 3,
+          "slot": 1
+        },
+        {
+          "day": 3,
+          "slot": 2
+        }
+      ]
+    },
+    {
+      "name": "Cara",
+      "availability": [
+        {
+          "day": 0,
+          "slot": 1
+        },
+        {
+          "day": 0,
+          "slot": 2
+        },
+        {
+          "day": 0,
+          "slot": 3
+        },
+        {
+          "day": 1,
+          "slot": 1
+        },
+        {
+          "day": 1,
+          "slot": 2
+        },
+        {
+          "day": 1,
+          "slot": 3
+        },
+        {
+          "day": 2,
+          "slot": 1
+        },
+        {
+          "day": 2,
+          "slot": 2
+        },
+        {
+          "day": 2,
+          "slot": 3
+        },
+        {
+          "day": 3,
+          "slot": 1
+        },
+        {
+          "day": 3,
+          "slot": 2
+        },
+        {
+          "day": 3,
+          "slot": 3
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "name": "A",
+      "subjects": [
+        {
+          "name": "Math",
+          "weekly_frequency": 3,
+          "type": "Lecture",
+          "teacher": "Alice",
+          "duration": 1,
+          "priority": 1
+        },
+        {
+          "name": "Physics",
+          "weekly_frequency": 2,
+          "type": "Lecture",
+          "teacher": "Bob",
+          "duration": 1,
+          "priority": 1
+        },
+        {
+          "name": "Physics Lab",
+          "weekly_frequency": 1,
+          "type": "Lab",
+          "teacher": "Bob",
+          "duration": 2,
+          "priority": 10
+        }
+      ]
+    },
+    {
+      "name": "B",
+      "subjects": [
+        {
+          "name": "Chemistry",
+          "weekly_frequency": 3,
+          "type": "Lecture",
+          "teacher": "Cara",
+          "duration": 1,
+          "priority": 1
+        },
+        {
+          "name": "Math",
+          "weekly_frequency": 2,
+          "type": "Lecture",
+          "teacher": "Alice",
+          "duration": 1,
+          "priority": 1
+        },
+        {
+          "name": "Chemistry Lab",
+          "weekly_frequency": 1,
+          "type": "Lab",
+          "teacher": "Cara",
+          "duration": 2,
+          "priority": 10
+        }
+      ]
+    }
+  ],
+  "preferences": {
+    "alternatives": 2
+  }
+}

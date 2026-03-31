@@ -1,0 +1,16 @@
+Section A
+Day/Slot,09:00-09:55,10:00-10:55,11:00-11:55,12:00-12:55
+Mon,"Physics Lab (Bob, Lab1)","Physics Lab (Bob, Lab1) [LAB-CONT]","Math (Alice, R101)","Math (Alice, R101)"
+Tue,"Math (Alice, R101)","Physics (Bob, R101)","Physics (Bob, R101)",-
+Wed,-,-,-,-
+Thu,-,-,-,-
+Fri,-,-,-,-
+
+Section B
+Day/Slot,09:00-09:55,10:00-10:55,11:00-11:55,12:00-12:55
+Mon,"Math (Alice, R101)","Chemistry Lab (Cara, Lab2)","Chemistry Lab (Cara, Lab2) [LAB-CONT]","Chemistry (Cara, R102)"
+Tue,-,"Chemistry (Cara, R102)","Chemistry (Cara, R102)","Math (Alice, R101)"
+Wed,-,-,-,-
+Thu,-,-,-,-
+Fri,-,-,-,-
+
